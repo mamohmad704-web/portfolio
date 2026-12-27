@@ -60,7 +60,16 @@
 - **عدّاد ماردش:** عدد مرات الغياب محفوظ على كارت كل مريض.
 - **حمل الأسبوع:** كام موعد محجوز في كل يوم من أيام الأسبوع.
 
-> صور احجز هتتضاف بعد أول تشغيل على الجهاز.
+### صور من التطبيق
+
+| | |
+| --- | --- |
+| <img src="images/ahgez-1-appointment.png" width="320"> | <img src="images/ahgez-2-patient-card.png" width="320"> |
+| الميعاد ورسالة التذكير | كارت المريض ومواعيده |
+| <img src="images/ahgez-3-patients.png" width="320"> | <img src="images/ahgez-4-new-appointment.png" width="320"> |
+| المرضى والبحث بالاسم أو الموبايل | ميعاد جديد |
+| <img src="images/ahgez-5-new-patient.png" width="320"> | <img src="images/ahgez-6-week.png" width="320"> |
+| مريض جديد | حمل الأسبوع: عدد المواعيد في كل يوم |
 
 ---
 
