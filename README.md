@@ -64,11 +64,11 @@
 
 | | |
 | --- | --- |
-| <img src="images/ahgez-1-appointment.png" width="320"> | <img src="images/ahgez-2-patient-card.png" width="320"> |
+| <img src="images/ahgez-1-appointment.png" width="420"> | <img src="images/ahgez-2-patient-card.png" width="420"> |
 | الميعاد ورسالة التذكير | كارت المريض ومواعيده |
-| <img src="images/ahgez-3-patients.png" width="320"> | <img src="images/ahgez-4-new-appointment.png" width="320"> |
+| <img src="images/ahgez-3-patients.png" width="420"> | <img src="images/ahgez-4-new-appointment.png" width="420"> |
 | المرضى والبحث بالاسم أو الموبايل | ميعاد جديد |
-| <img src="images/ahgez-5-new-patient.png" width="320"> | <img src="images/ahgez-6-week.png" width="320"> |
+| <img src="images/ahgez-5-new-patient.png" width="420"> | <img src="images/ahgez-6-week.png" width="420"> |
 | مريض جديد | حمل الأسبوع: عدد المواعيد في كل يوم |
 
 ---
